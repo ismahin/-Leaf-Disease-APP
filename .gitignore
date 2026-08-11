@@ -3,7 +3,6 @@ frontend/dist
 backend/__pycache__
 backend/.venv
 backend/.env
-backend/Models
 .env
 *.pyc
 .DS_Store
